@@ -12,7 +12,7 @@
             position: fixed;
             top: 0; left: 0;
             width: 100%; height: 100%;
-            background-color: #f7f3eb; /* 與網頁一致的溫暖淺米色底 */
+            background-color: #f7f3eb; 
             display: flex;
             flex-direction: column;
             justify-content: center;
@@ -44,23 +44,23 @@
         .btn-outline {
             color: #ffffff !important;
             border: 2px solid #ffffff !important;
-            background: rgba(255, 255, 255, 0.15) !important; /* 加上微微透明白底，在橫幅圖上更清楚 */
+            background: rgba(255, 255, 255, 0.15) !important;
         }
         .btn-outline:hover {
             background: #ffffff !important;
-            color: #6b5344 !important; /* 滑鼠移過去時變成白底咖啡色字 */
+            color: #6b5344 !important; 
         }
 
         a, .nav-links a {
-            color: #6b5344 !important;      /* 跟內文一致的淺咖啡色 */
-            text-decoration: none !important; /* 拿掉預設底線 */
+            color: #6b5344 !important;    
+            text-decoration: none !important; 
             transition: color 0.2s !important;
         }
         a:hover, .nav-links a:hover {
-            color: #9c8270 !important;      /* 滑鼠移過去時變成柔和深米色 */
+            color: #9c8270 !important;      
         }
 
-        /* 保留有底色按鈕的文字顏色，避免與底色重疊 */
+    
         .btn-primary, .btn-pink {
             color: #ffffff !important;
         }
@@ -72,22 +72,22 @@
         }
 
           :root {
-            --bg-dark: #f7f3eb;        /* 溫暖淺米色主背景 */
-            --bg-card: #ffffff;        /* 純白卡片底色 */
-            --primary: #38bdf8;        /* 明亮晴空藍 */
-            --accent: #f472b6;         /* 甜美櫻花粉 */
-            --text-main: #6b5344;      /* 主文字：溫暖淺咖啡色（清楚又柔和） */
-            --text-muted: #9c8270;     /* 輔助文字：溫柔深米色（拿鐵奶茶色） */
+            --bg-dark: #f7f3eb;        
+            --bg-card: #ffffff;      
+            --primary: #38bdf8;     
+            --accent: #f472b6;       
+            --text-main: #6b5344;      
+            --text-muted: #9c8270;    
         .hero h1 {
             font-size: 3.2rem;
             letter-spacing: 3px;
             margin-bottom: 15px;
-            color: #F5F5DC; /* 調淺的柔和拿鐵咖啡色 */
+            color: #F5F5DC;
             text-shadow: 0 0 22px rgba(255, 255, 255, 0.98), 0 2px 8px rgba(255, 255, 255, 0.9);
         }
         .hero p {
             max-width: 650px;
-            color: #F5F5DC; /* 更輕盈的淺可可米色 */
+            color: #F5F5DC; 
             font-size: 1.1rem;
             margin-bottom: 30px;
             font-weight: 600;
@@ -106,7 +106,7 @@
             line-height: 1.6;
         }
 
-        /* 頂部固定導覽列 */
+   
         nav {
             width: 100vw !important;
             max-width: 100% !important;
@@ -130,7 +130,7 @@
         }
 
 
-        /* 滿版主視覺區 (Hero Banner) */
+       
         .hero {
             position: relative;
             min-height: 85vh;
@@ -140,7 +140,7 @@
             align-items: center;
             text-align: center;
             padding: 100px 20px 60px;
-            /* 這裡會讀取同資料夾的 banner.png，並加上半透明深色遮罩讓文字清楚 */
+          
             background: linear-gradient(to bottom, rgba(15,23,42,0.5), rgba(15,23,42,0.95)),
                         url('banner.png') center/cover no-repeat,
                         linear-gradient(135deg, #1e3a8a 0%, #311042 100%);
@@ -163,7 +163,7 @@
         .section-sub { color: var(--primary); font-size: 0.9rem; letter-spacing: 3px; text-transform: uppercase; }
         .section-title { font-size: 2.2rem; margin-top: 5px; }
 
-        /* 官方主頻道看板 */
+    
         .channel-box {
             background: var(--bg-card);
             border-radius: 20px;
@@ -186,7 +186,6 @@
             padding: 4px 14px; border-radius: 20px; font-weight: bold; margin-top: 6px;
         }
 
-        /* 影片展示網格 */
         .videos-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -216,7 +215,7 @@
         }
         .member-card:hover { transform: translateY(-8px); border-color: var(--primary); }
         
-        /* 立繪圖片專屬框 */
+       
         .tachie-box {
             width: 100%;
             height: 360px; /* 立繪高度，可依圖片比例微調 */
@@ -230,7 +229,7 @@
         .tachie-box img {
             width: 100%;
             height: 100%;
-            object-fit: contain; /* 完整顯示全身或半身立繪不被裁切 */
+            object-fit: contain;
             object-position: bottom;
             transition: transform 0.3s;
         }
@@ -243,8 +242,8 @@
         .member-desc { color: var(--text-muted); font-size: 0.95rem; margin-bottom: 20px; flex-grow: 1; }
                 .member-btn {
             text-align: center;
-            background: #efe9dd; /* 溫暖奶茶米色底，在白色卡片上很清楚 */
-            color: #5c4333;      /* 淺咖啡色文字，不會白字隱形 */
+            background: #efe9dd;
+            color: #5c4333;   
             padding: 10px;
             border-radius: 10px;
             text-decoration: none;
@@ -323,7 +322,7 @@
 
     <div class="channel-box">
         <div class="channel-info">
-            <!-- 放社團頭像 logo.png -->
+            <!-- 社團頭像 logo.png -->
             <img src="logo.png" alt="三緣色頭像" class="channel-avatar" onerror="this.src='https://placeholder.com'">
             <div>
                 <h3>三緣色 FateColors 官方頻道</h3>
@@ -333,16 +332,16 @@
         <a href="https://youtube.com/channel/UCLgeqis98XPhkKh8t06qjIw?si=55-xw_174xFi_jzN" target="_blank" class="btn btn-primary">前往訂閱頻道</a>
     </div>
 
-   <!-- 精選影片牆（可放多部影片） -->
+   <!-- 精選影片牆 -->
 <div class="videos-grid">
-    <!-- 第一部影片（已幫你把你的 Shorts 轉成正確的 embed 格式） -->
+    <!-- 第一部影片 -->
     <div class="video-card">
         <div class="video-wrapper">
             <iframe src="https://youtube.com" allowfullscreen></iframe>
         </div>
     </div>
 
-    <!-- 第二部影片（預設自動抓三緣色官方頻道最新上傳影片，也可自己換成其他影片ID） -->
+    <!-- 第二部影片-->
     <div class="video-card">
         <div class="video-wrapper">
             <iframe src="https://youtube.com" allowfullscreen></iframe>
@@ -411,16 +410,16 @@
 
     <div class="upcoming-grid">
         <div class="upcoming-card">
-            <div class="upcoming-date">2026.12.24</div>
-            <h3 class="upcoming-title">聖誕節活動企劃</h3>
-            <p class="upcoming-desc">今年聖誕節，讓三緣色陪你一起度過吧！</p>
+            <div class="upcoming-date">2027.1.1</div>
+            <h3 class="upcoming-title">新年慶祝企劃</h3>
+            <p class="upcoming-desc">一年的第一天，來和三緣色成員們說說話吧！</p>
  <a href="https://x.com/Fate_Colors/status/2123668708161896579?a=SemUX20drZqGcTK_lNk&s=20" target="_blank" class="event-link-btn btn-pink">投稿問題 ➔</a>
 </div>
-        <!-- 未來如果還有第二個即將登場的活動，直接複製上面一組 <div class="upcoming-card">...</div> 貼在這裡就會自動並排！ -->
+       
     </div>
 </section>
 
-<!-- 大標 2：重大活動日程（歷史里程碑） -->
+<!-- 大標 2：重大活動日程 -->
 <section id="events" class="section">
     <div class="section-header">
         <div class="section-sub">Milestones & History</div>
@@ -445,16 +444,16 @@
 
 <script>
     const CHANNEL_IDS = {
-        'subs-group': 'UCLgeqis98XPhkKh8t06qjIw' // 三緣色官方頻道 ID
+        'subs-group': 'UCLgeqis98XPhkKh8t06qjIw' 
     };
 
     async function loadSubscriberCount(elementId, channelId) {
         const el = document.getElementById(elementId);
         if (!el) return;
 
-        // 目標統計接口
+     
         const targetApi = `https://socialcounts.org{channelId}`;
-        // 透過公開 CORS 代理通道，解決本機 file:/// 被瀏覽器阻擋的問題
+        
         const proxyUrl = `https://allorigins.win{encodeURIComponent(targetApi)}`;
 
         try {
@@ -528,12 +527,12 @@
             if (tip) tip.style.opacity = '1';
         }, 100);
 
-        // 停留展示約 3.5 秒後，自動慢慢淡出進入主網頁
+        
         setTimeout(() => {
             closeSplash();
         }, 3800);
 
-        // 抓取三緣色官方頻道訂閱數
+        
         loadSubscriberCount('subs-group', 'UCLgeqis98XPhkKh8t06qjIw');
     });
 </script>
